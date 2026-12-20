@@ -1,0 +1,15 @@
+# Limits of the record
+
+**The inquiry is still hearing evidence.** Jayne Senior gave sworn testimony on 18 December 2026. The statements about the violence she described are her evidence. The inquiry’s findings are for its panel. Under [section 1.3 of its terms](record/terms.html), the inquiry cannot determine civil or criminal liability.
+
+**The estimate covers Rotherham borough, 1997–2013.** The [Jay inquiry](record/jay_council.pdf#page=36) drew on agency records, minutes and case information. Paragraph 4.7 gives a lower bound of 1,400 children and describes it as likely conservative. The executive summary on printed page 1 says approximately 1,400. The chapter summary on printed page 29 says more than 1,400. The figure follows the detailed conclusion. It covers sexual exploitation across the borough. It cannot identify a total for a particular group, offence or prosecution.
+
+**The dates describe different records.** At [paragraph 8.17](record/jay_council.pdf#page=77), Jay dates a diagram and supporting papers to 2001. The source gives no month. Concerns predate that document. The evidence cited here does not identify the individuals in the diagram as the five men convicted in Operation Central. The intervals therefore cannot measure a single case’s time to prosecution. The [inspection](record/inspection.pdf#page=49) separately records a 2007 prosecution for offences against boys. The [police watchdog](record/linden.pdf#page=123) qualifies its description of Central as the force’s first major investigation of this kind.
+
+**One report differs on the year.** [Drew, printed p. 30](record/drew_review.pdf#page=30), says November 2011. [Jay, printed p. 12](record/jay_council.pdf#page=18), and the [inspection, printed p. 49](record/inspection.pdf#page=52), both say November 2010. The police watchdog’s Annex A also gives 2010. The card uses the date on which Jay and the inspection agree.
+
+**The national question is narrower.** The [June 2025 audit](record/casey.pdf#page=6) addressed group-based child sexual exploitation. Its data discussion covers England and Wales. The audit explained why it could not assess the national scale. The borough estimate cannot supply the missing national figure.
+
+**The transcript has conflicting labels.** The [official hearing listing](record/friday_pm_page.html) and the opening of the [afternoon transcript](record/friday_pm.pdf#page=1) identify 18 December 2026. The running header on PDF page 4 names the Southport Inquiry and gives 9 December. The source is preserved as supplied. The passage on printed page 16 gives examples. It does not attach an ethnicity to those particular examples or say the same child experienced both. The visible clip retains the witness’s qualification about the children’s belief.
+
+Only the BBC lead and retrieval details are recorded in [news_lead.tsv](news_lead.tsv). The recorded response digest belongs to the fetched page. The page itself is excluded. The card derives its account from the inquiry transcript.

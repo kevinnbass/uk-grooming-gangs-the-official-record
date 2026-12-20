@@ -1,0 +1,30 @@
+element_id	date	text	claim_ids
+topic		ENGLAND    ·    CHILD SEXUAL EXPLOITATION	R11 R11d HE01
+type		THE RECORD	R9 R2 R10 R4 N3 HE11
+title		Warnings in Rotherham	R9 R2 R10 R4 R11
+qualifier		AT LEAST	R11
+estimate		1,400	R11
+people		children sexually exploited	R11
+area		in Rotherham, 1997–2013	R11 R11d
+basis		Likely a conservative estimate	R11
+source		Jay inquiry, p. 30	R11
+diagram	2001	Risky Business gave police a diagram.	R9
+dsource		Jay, p. 71	R9
+dcrop		A diagram and backing papers supplied to the Police in 2001 by Risky Business linked alleged perpetrators with victims, taxi companies and individual drivers.	R9
+briefings	2004–05	Councillors and senior officers were briefed.	R2 R2a R2b R2c
+bsource		Jay, pp. 80, 110   ·   Council inspection, p. 38	R2 R2b R2c
+start	2008	Police opened Operation Central.	R10 R5 R5b
+ssource		Jay, p. 10	R10
+verdict	Nov. 2010	Five men were convicted in that case.	R4 R10a
+vsource		Jay, p. 12   ·   Council inspection, p. 49	R4 R10a
+audit	June 2025	National audit of child exploitation	N3a N3b
+asource		Casey, p. 6	N3 N3a
+acrop		We were unable to provide an assessment on the scale of group-based child sexual exploitation.	N3
+hearing	Dec. 18, 2026	Independent Inquiry into Grooming Gangs	HE01 HE08 HE09
+account		Under oath, Jayne Senior described guns held to children’s heads.	HE09 HE11 HE11a
+tcrop		Being made to dig their own graves, believing they are going to be their own graves.	HE11
+tsource		Transcript, p. 16	HE11
+note1		The inquiry continues. Senior’s testimony is distinct from its findings.	HE01a HE01b HE07 HE08 HE09 HE11
+note2		It cannot determine criminal or civil liability. Terms, §1.3.	HE07
+note3		The transcript’s running header names the Southport Inquiry.	HE08 HE15
+note4		Drew (p. 30) dates convictions to 2011. Jay and the inspection say 2010.	R6 R4 R10a
